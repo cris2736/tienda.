@@ -1,0 +1,96 @@
+/* Reset general */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estilos de cuerpo */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #fff0f5; /* Rosa pastel de fondo */
+    color: #4a3b40;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Encabezado y menú */
+header {
+    text-align: center;
+    padding: 10px 0;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: #d4a5b8;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #b57c8a;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #e8b4b8;
+}
+
+/* Secciones de contenido */
+h2 {
+    font-size: 1.8rem;
+    color: #e8b4b8;
+    margin-top: 25px;
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+p {
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 15px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+ul {
+    max-width: 400px;
+    margin: 0 auto 20px auto;
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 8px;
+    color: #6b5b60;
+}
+
+/* Líneas divisiorias */
+hr {
+    border: 0;
+    height: 2px;
+    background: #f3d1dc;
+    margin: 20px 0;
+}
+
+/* Pie de página */
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.9rem;
+    color: #9c8c91;
+}
+
+footer ul {
+    list-style: none;
+    padding: 0;
+    margin: 5px 0;
+}
